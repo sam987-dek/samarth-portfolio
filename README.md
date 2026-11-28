@@ -36,7 +36,7 @@ npm run build    # production build: must pass before you deploy
 
 1. Push this folder to a new GitHub repo.
 2. On vercel.com, choose **Add New → Project** and import the repo. The defaults are correct.
-3. After the first deploy, add the environment variable `NEXT_PUBLIC_SITE_URL` with your real URL (e.g. `https://your-name.vercel.app`) and redeploy. It's used for the sitemap and share previews.
+3. Share previews and the sitemap use the Vercel production domain automatically. Only if you add a custom domain, set `NEXT_PUBLIC_SITE_URL` to it (e.g. `https://samarthpatil.dev`) and redeploy.
 
 ## How the motion works
 

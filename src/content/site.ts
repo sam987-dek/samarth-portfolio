@@ -6,8 +6,13 @@ export const site = {
   nickname: "Samy",
   location: "Bengaluru",
 
-  // Set NEXT_PUBLIC_SITE_URL in Vercel once you know your domain (used for SEO + sitemap).
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://samarth-patil.vercel.app",
+  // Used for share previews and the sitemap. On Vercel this is picked up automatically from the
+  // project's production domain; set NEXT_PUBLIC_SITE_URL only if you add a custom domain.
+  url:
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "http://localhost:3000"),
 
   title: "Samarth Patil · Student builder",
   description:
@@ -66,7 +71,7 @@ export const next = {
   title: "What's next",
   intro:
     "I like knowing how things work underneath, whether that's a payment flow, an AI agent or the business behind a product. Next I want to see how real teams ship and run software.",
-  learning: ["Docker", "Kubernetes", "TypeScript"],
+  learning: ["Docker", "AWS", "React Native", "AI agents & RAG"],
   ask:
     "Building something interesting, or want to talk about something I've built? I reply fastest on email.",
   // A light personal touch, on purpose not its own section.

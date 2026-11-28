@@ -8,7 +8,7 @@ export const started: ChapterIntro & { items: SmallCommit[] } = {
   command: "git init",
   title: "Where it started",
   intro:
-    "My first commit was a to-do list: add a task, tick it off, hear a ding. Then came a recipe finder, a notes app, a job-cards page in React and two tiny browser games. None of them is impressive, but they taught me how a page becomes an app.",
+    "My first commit was a to-do list: add a task, tick it off, hear a ding. Then came a recipe finder, a notes app, a job-cards page in React and two tiny browser games. Small projects, but they taught me how a page becomes an app.",
   items: [
     {
       id: "todo",
@@ -96,7 +96,7 @@ export const deeper: ChapterIntro & { team: TeamProject[]; events: SmallCommit[]
       myPart:
         "I added the LLM planner adapter behind the team's graph contract, then planner test scripts, a graph page and a minimal sandbox check. Both PRs are merged.",
       links: [
-        { label: "Code", href: "https://github.com/sam987-dek/AI-Copilot-with-Remote-Control-Execution" },
+        { label: "Team repo", href: "https://github.com/TrinankurD-06/AI-Copilot" },
         { label: "PR #4", href: "https://github.com/TrinankurD-06/AI-Copilot/pull/4" },
         { label: "PR #5", href: "https://github.com/TrinankurD-06/AI-Copilot/pull/5" },
       ],
@@ -129,7 +129,7 @@ export const deeper: ChapterIntro & { team: TeamProject[]; events: SmallCommit[]
     {
       id: "hackathons",
       title: "Hackathons",
-      note: "Attended hackathons, building with small teams against the clock.",
+      note: "Building with small teams against the clock.",
     },
   ],
 };

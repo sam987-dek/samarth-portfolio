@@ -97,7 +97,7 @@ export default function Home() {
             <p className="mt-2 font-display text-2xl font-semibold sm:text-3xl">merged pull requests</p>
             <p className="mt-1 text-muted">
               across {stats.repos} repositories ·{" "}
-              <a className="link" href="https://github.com/pulls?q=is%3Apr+author%3Asam987-dek" {...newTab}>
+              <a className="link" href="https://github.com/search?q=author%3Asam987-dek+is%3Apr+is%3Amerged&type=pullrequests" {...newTab}>
                 see them on GitHub
               </a>
             </p>

@@ -14,7 +14,10 @@ const i = (n: number) => ({ "--i": n }) as CSSProperties;
 */
 export default function Gate() {
   const shots = [...realPeopleProjects, ...fullStackProjects].flatMap((p) => (p.image ? [p.image] : []));
-  const tiles = [...shots, ...shots, ...shots].slice(0, 9); // 3x3 grid of project pages
+  // 3x3 grid of project pages. Rotated by one so a bright page (not dark HaqDaar) sits in the
+  // centre, which is what phones see through the letters.
+  const ring = [...shots.slice(1), ...shots.slice(0, 1)];
+  const tiles = [...ring, ...ring, ...ring].slice(0, 9);
 
   // Where each tile flies when the collage shatters: straight out from the centre of the grid,
   // with a spin. Row r, column c (0..2); the middle tile drops down.

@@ -324,7 +324,7 @@ html.gate-open, html.gate-leaving { overflow: hidden; } /* hold the page still *
   font-family: var(--font-bricolage), sans-serif;
   font-stretch: 75%;
   font-weight: 800;
-  font-size: min(25vw, 36vh);
+  font-size: min(22vw, 36vh);
   letter-spacing: -0.01em;
 }
 /* The dark layer fades out over the last ~10% of the dive. */
@@ -334,8 +334,8 @@ html.gate-open, html.gate-leaving { overflow: hidden; } /* hold the page still *
 /* Layer 3: everything around the word. Fades out as you dive in (--gp). */
 .gate-ui { position: absolute; inset: 0; pointer-events: none; opacity: calc(1 - var(--gp, 0) * 6); }
 .gate-leaving .gate-ui { opacity: 0; }
-.gate-kicker { position: absolute; left: 0; right: 0; text-align: center; top: calc(50% - min(25vw, 36vh) * 0.62); transform: translateY(-100%); }
-.gate-below { position: absolute; left: 0; right: 0; top: calc(50% + min(25vw, 36vh) * 0.42); }
+.gate-kicker { position: absolute; left: 0; right: 0; text-align: center; top: calc(50% - min(22vw, 36vh) * 0.62); transform: translateY(-100%); }
+.gate-below { position: absolute; left: 0; right: 0; top: calc(50% + min(22vw, 36vh) * 0.42); }
 
 @keyframes gate-in { from { opacity: 0; transform: translateY(0.6rem); } }
 @keyframes wheel { 0% { transform: translateY(0); opacity: 1; } 70% { transform: translateY(0.6rem); opacity: 0; } 100% { opacity: 0; } }
