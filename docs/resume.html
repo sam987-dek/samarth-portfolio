@@ -1,0 +1,154 @@
+<!doctype html>
+<!--
+  Source for public/resume.pdf (the public copy on the website).
+  Same content as Samarth_Patil_Resume.pdf, minus: phone number, internship line, GSSoC.
+  To regenerate after editing: see README ("Résumé").
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Samarth Patil · Résumé</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --navy: #1c335c; --teal: #127a86; --ink: #1d1d1f; --muted: #555b63; --rule: #d6dde6; --tint: #eef5f6; }
+  body { font-family: Lato, "Helvetica Neue", Arial, sans-serif; font-size: 9.1pt; line-height: 1.3; color: var(--ink); width: 210mm; padding: 7mm 9mm; }
+  a { color: var(--teal); text-decoration: none; font-weight: 700; }
+  header { background: var(--navy); color: #fff; border-radius: 9px; padding: 5mm 6mm; display: flex; justify-content: space-between; align-items: center; }
+  header h1 { font-size: 23pt; line-height: 1.1; }
+  header .tag { color: #b9cbe4; font-size: 10.5pt; margin-top: 1mm; }
+  header .contact { text-align: right; font-size: 9.2pt; line-height: 1.5; }
+  header .contact b { font-weight: 700; }
+  .card { border: 1px solid var(--rule); border-radius: 8px; padding: 2.6mm 3.6mm; margin-top: 2.2mm; }
+  .card.tint { background: var(--tint); }
+  h2 { font-size: 11pt; color: var(--navy); border-left: 3px solid var(--teal); padding-left: 2.2mm; margin-bottom: 2mm; }
+  .grid { display: grid; grid-template-columns: 34% 1fr; gap: 0 2.6mm; }
+  h3 { font-size: 9.8pt; color: var(--teal); margin-top: 1.4mm; }
+  .item { margin-top: 2.2mm; }
+  .item:first-of-type { margin-top: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .row .name { font-weight: 700; font-size: 10.2pt; }
+  .row .name i { color: var(--teal); font-weight: 700; font-size: 9.4pt; margin-left: 1.2mm; }
+  .meta { color: var(--muted); font-style: italic; font-size: 8.8pt; }
+  ul { margin: 0.8mm 0 0 4mm; }
+  li { margin-top: 0.5mm; }
+  li::marker { color: var(--navy); }
+  .glance { display: grid; grid-template-columns: 17mm 1fr; gap: 1.6mm 2mm; align-items: center; }
+  .glance b { color: var(--teal); font-size: 16pt; }
+  .edu { margin-top: 2.2mm; }
+  .edu:first-of-type { margin-top: 0; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Samarth Patil</h1>
+      <div class="tag">Full-stack developer · React · Node.js · TypeScript · Java</div>
+    </div>
+    <div class="contact">
+      Bengaluru, Karnataka<br>
+      <b>samarthmpatil2006@gmail.com</b><br>
+      <b>github.com/sam987-dek</b><br>
+      <b>linkedin.com/in/samarth-patil-20-12-2006-7-</b>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>Summary</h2>
+    <p>Second-year Computer Science &amp; AI student at Scaler School of Technology, studying in parallel for the IIT Madras online BS. I take messy real-world problems all the way to a deployed product: <b>six apps live</b> on Vercel and Render, with auth, payments, REST APIs and LLMs. Now building an AI copilot that safely runs real commands on remote machines.</p>
+  </section>
+
+  <div class="grid">
+    <div>
+      <section class="card">
+        <h2>Skills</h2>
+        <h3>Languages</h3><p>JavaScript (ES6+), TypeScript, Java, Python, SQL, HTML, CSS</p>
+        <h3>Frontend</h3><p>React, Next.js, Tailwind CSS, React Router, Context API, React Hook Form</p>
+        <h3>Backend</h3><p>Node.js, Express, REST APIs, JWT auth, Razorpay, LLM APIs, Spring Boot, Flask</p>
+        <h3>Data / Cloud</h3><p>MongoDB, Supabase, Firebase / Firestore, Vercel, Render</p>
+        <h3>Tools</h3><p>Git, GitHub, Postman, npm, VS Code, Label Studio, CVAT</p>
+        <h3>Learning</h3><p>Docker, AWS, React Native, AI agents &amp; RAG</p>
+      </section>
+
+      <section class="card">
+        <h2>At a Glance</h2>
+        <div class="glance">
+          <b>6</b><span>apps live in production on Vercel and Render</span>
+          <b>2</b><span>programs in parallel: Scaler + IIT Madras</span>
+          <b>3</b><span>AI-powered builds: copilot, trip planner, case packs</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Education</h2>
+        <div class="edu">
+          <b>Scaler School of Technology</b>
+          <div class="meta">Undergraduate Program, Computer Science &amp; AI<br>Bengaluru · 2025 – 2029 (expected)</div>
+          <p>DSA, Advanced DSA, DBMS, OS, Computer Networks, MERN, Classical ML, Spring Boot</p>
+        </div>
+        <div class="edu">
+          <b>IIT Madras</b>
+          <div class="meta">BS in Data Science and Applications (Online)<br>Ongoing</div>
+          <p>Machine Learning Foundations, Java, System Commands (Linux), Modern App Development (Flask)</p>
+        </div>
+      </section>
+    </div>
+
+    <div>
+      <section class="card tint">
+        <h2>Flagship Project</h2>
+        <div class="row"><span class="name">AI Copilot with Remote Control &amp; Execution</span><a href="https://github.com/sam987-dek/AI-Copilot-with-Remote-Control-Execution">Code</a></div>
+        <div style="color:var(--teal);font-weight:700;font-style:italic">An AI that doesn’t just suggest — it acts, safely.</div>
+        <div class="meta">Incubator team project · in progress · Node.js · React · LLM APIs · Docker · SSH / CLI</div>
+        <ul>
+          <li>Turns plain-English requests into an <b>action graph</b> of steps and executes them on remote systems over CLI, SSH and APIs, with a human in control.</li>
+          <li>Safety layer: <b>Docker-sandboxed execution</b>, per-action permissions, <b>risk-scored commands</b> with auto-rejection of unsafe ones, and three supervision modes.</li>
+          <li>Execute → observe → validate → re-plan loop with full action logs and a dashboard to approve, interrupt or edit plans; team workflow on branches, PRs and reviews.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>More Projects</h2>
+        <div class="item">
+          <div class="row"><span class="name">HaqDaar<i>Get back what you’re owed.</i></span><span><a href="https://haq-daar.vercel.app">Live</a> · <a href="https://github.com/sam987-dek/HaqDaar">Code</a></span></div>
+          <div class="meta">MongoDB · Express · React · Node.js · Render · Vercel</div>
+          <ul>
+            <li>Turns a person’s situation into a <b>ready-to-file case pack</b> for claiming legal dues: job-exit final settlements and flight compensation.</li>
+            <li>REST API on Render with a health-check endpoint; React frontend on Vercel with smooth page transitions.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="name">TripEase<i>Plan smarter, travel calmer.</i></span><span><a href="https://trip-planner-3gmx.vercel.app">Live</a> · <a href="https://github.com/sam987-dek/Trip-Planner">Code</a></span></div>
+          <div class="meta">Next.js · TypeScript · Supabase · OpenRouter · Geoapify · OpenWeather</div>
+          <ul>
+            <li>AI planner generating <b>personalised day-by-day itineraries</b> with local spots, food and live weather.</li>
+            <li>Three third-party APIs behind a <b>server-side proxy</b> so keys never reach the browser; Supabase auth and saved trips.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="name">ShopCart<i>A full-stack store with real payments.</i></span><span><a href="https://shopcart-mern.vercel.app">Live</a> · <a href="https://github.com/sam987-dek/ShopCart-MERN">Code</a></span></div>
+          <div class="meta">MongoDB · Express · React · Node.js · JWT · Razorpay</div>
+          <ul><li><b>JWT authentication</b>, catalogue, wishlist and cart, with the <b>Razorpay</b> payment gateway at checkout.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="name">S’MART<i>A React storefront over 100+ live products.</i></span><span><a href="https://e-commerce-website-project-2.vercel.app">Live</a> · <a href="https://github.com/sam987-dek/E-commerce-Website-Project-2-">Code</a></span></div>
+          <div class="meta">React · Context API · Axios · React Hook Form · Yup · Tailwind</div>
+          <ul><li>Search, multi-parameter filters, cart and wishlist persisted to localStorage, and validated checkout.</li></ul>
+        </div>
+        <p class="item"><b>Also built:</b> MealMate, home-cook discovery (<a href="https://meal-mate-end-term-project-tau.vercel.app">Live</a>) · DayTrack, tasks + habits + expenses (<a href="https://sam987-dek.github.io/DayTrack/">Live</a>) · a POSIX-style shell in Java, CodeCrafters (<a href="https://github.com/sam987-dek/codecrafters-shell-java">Code</a>)</p>
+      </section>
+
+      <section class="card">
+        <h2>Open Source</h2>
+        <div class="item">
+          <b>GenAI Security Project · finbot-ctf</b>
+          <div class="meta">Ongoing</div>
+          <p>Working on the capability-scoped tools defence track (issue #591) of an open-source security CTF for AI agents.</p>
+        </div>
+        <p class="item">Merged PRs in open-source repos: GitHub <b>Pull Shark</b> and <b>Pair Extraordinaire</b> achievements.</p>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
